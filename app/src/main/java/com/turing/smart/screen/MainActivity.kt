@@ -50,6 +50,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
+        TuringSmartScreen.init()
+
         ContextCompat.registerReceiver(
             this,
             detachReceiver,
@@ -89,7 +91,7 @@ class MainActivity : ComponentActivity() {
                                             .requestPermission(device) ?: return@launch
                                         val conn = usbManager.openDevice(grantedDevice)
                                         val fd = conn.fileDescriptor
-                                        println(fd)
+                                        TuringSmartScreen.debug(fd)
                                     }
                                 }) {
                                     Text("Request permission for ${device.deviceName}")

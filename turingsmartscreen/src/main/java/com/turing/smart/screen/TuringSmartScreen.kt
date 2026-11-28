@@ -7,9 +7,12 @@ class TuringSmartScreen {
         }
 
         @JvmStatic
+        external fun init()
+
+        @JvmStatic
         external fun helloWorld(): String
 
         @JvmStatic
-        external fun getSerialDevices(): List<String>
+        external fun debug(fd: Int)
     }
 }
