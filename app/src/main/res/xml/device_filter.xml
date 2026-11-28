@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ID 1a86:5722 QinHeng Electronics UsbMonitor -->
+    <usb-device vendor-id="6790" product-id="22306" />
+
+    <!-- ID 0951:1666 Kingston Technology DataTraveler 100 G3/G4/SE9 G2/50 Kyson -->
+    <usb-device vendor-id="2385" product-id="5374" />
+</resources>
